@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塔罗牌抽卡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <header class="header">
+            <h1>Mystic Tarot</h1>
+            <p>静心，默念你的问题，然后抽取三张牌。</p>
+        </header>
+
+        <div class="question-area">
+            <input type="text" id="questionInput" placeholder="在此写下你的问题（可留空）" autocomplete="off">
+        </div>
+
+        <div class="result-question" id="resultQuestion"></div>
+
+        <!-- 三张牌阵区域 -->
+        <div class="card-stage" id="cardStage">
+            <!-- 过去 -->
+            <div class="tarot-card">
+                <div class="card-inner" id="cardInnerPast">
+                    <div class="card-face card-back"><span>✦</span></div>
+                    <div class="card-face card-front">
+                        <div class="card-position-label">过去</div>
+                        <h2 class="card-name"></h2>
+                        <p class="card-position"></p>
+                    </div>
+                </div>
+            </div>
+            <!-- 现在 -->
+            <div class="tarot-card">
+                <div class="card-inner" id="cardInnerPresent">
+                    <div class="card-face card-back"><span>✦</span></div>
+                    <div class="card-face card-front">
+                        <div class="card-position-label">现在</div>
+                        <h2 class="card-name"></h2>
+                        <p class="card-position"></p>
+                    </div>
+                </div>
+            </div>
+            <!-- 未来 -->
+            <div class="tarot-card">
+                <div class="card-inner" id="cardInnerFuture">
+                    <div class="card-face card-back"><span>✦</span></div>
+                    <div class="card-face card-front">
+                        <div class="card-position-label">未来</div>
+                        <h2 class="card-name"></h2>
+                        <p class="card-position"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn-draw" id="drawBtn">抽取三张牌</button>
+        </div>
+
+        <!-- AI 综合解读区域 -->
+        <div class="spread-reading" id="spreadReading"></div>
+
+        <p class="hint" id="hint">点击按钮，让牌面为你揭示答案</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
